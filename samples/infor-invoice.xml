@@ -1,0 +1,6 @@
+<InforInvoice>
+  <InvoiceNumber>DEMO-1001</InvoiceNumber>
+  <BusinessPartner>CUST-001</BusinessPartner>
+  <Currency>SGD</Currency>
+  <InvoiceAmount>1250.50</InvoiceAmount>
+</InforInvoice>

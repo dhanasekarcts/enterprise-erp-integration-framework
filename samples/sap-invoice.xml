@@ -1,0 +1,6 @@
+<SAPInvoice>
+  <DocumentNumber>DEMO-1001</DocumentNumber>
+  <SoldToParty>CUST-001</SoldToParty>
+  <CurrencyCode>SGD</CurrencyCode>
+  <NetAmount>1250.50</NetAmount>
+</SAPInvoice>
