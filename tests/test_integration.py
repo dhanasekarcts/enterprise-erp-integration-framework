@@ -4,7 +4,7 @@ from app.main import app
 
 client = TestClient(app)
 SAMPLES = Path(__file__).resolve().parents[1] / "samples"
-HEADERS = {"Content-Type": "application/xml"}
+HEADERS = {"Content-Type": "application/xml", "X-API-Key": "test-only-not-a-real-key-12345"}
 
 
 def submit(source, content):
@@ -49,7 +49,7 @@ def test_mismatched_source():
 
 
 def test_wrong_content_type():
-    assert client.post("/v1/invoices/sap", json={}).status_code == 415
+    assert client.post("/v1/invoices/sap", json={}, headers={"X-API-Key": HEADERS["X-API-Key"]}).status_code == 415
 
 
 def test_oversize_payload():
